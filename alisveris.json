@@ -1,40 +1,50 @@
 {
     "firsatlar": [
         {
-            "id": "cke11csh1cv1uk3rps1gz8",
-            "name": "Kraft Berlin Bebek Arabası Grey",
-            "store": "Hepsiburada",
-            "price": "7203 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🛒",
-            "buyUrl": "https://www.hepsiburada.com"
-        },
-        {
-            "id": "3s0xpjn4dtjmn321exp8y",
-            "name": "Philips Avent Antikolik Biberon 260ml",
-            "store": "Amazon",
-            "price": "389 TL",
+            "id": "2rjeyqaxhd6i1hhm9adxg",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
+            "store": "e-bebek",
+            "price": "307 TL",
             "discountBadge": "En Ucuz Fiyat",
-            "icon": "🍼",
-            "buyUrl": "https://www.amazon.com"
+            "icon": "👕",
+            "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "k1pwm5kz45ew30hvfcixo",
+            "id": "6r9uomwiny9lirwkqhjy3",
             "name": "Uni Baby Aktif Islak Mendil 3'lü",
             "store": "e-bebek",
-            "price": "99 TL",
-            "discountBadge": "Flaş İndirim",
+            "price": "113 TL",
+            "discountBadge": "Süper Fiyat",
             "icon": "🧻",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "zu7ey27zb7glnuc1v8fo5",
-            "name": "Pilsan Pratik Mama Sandalyesi",
-            "store": "Civil",
-            "price": "543 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "🪑",
-            "buyUrl": "https://www.civil.com"
+            "id": "i2y77wzs8rcxib592rypib",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "store": "Joker",
+            "price": "1196 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🌡️",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "qfl0940ioi2whx28ng8l",
+            "name": "Carter's Organik Pamuk Tulum",
+            "store": "Amazon",
+            "price": "501 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "👶",
+            "buyUrl": "https://www.amazon.com"
+        },
+        {
+            "id": "0vu779yacnvrq5nnuqj8o59",
+            "name": "Sleepy Natural Islak Mendil 12'li",
+            "store": "Trendyol",
+            "price": "219 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🧻",
+            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
+            "buyUrl": "https://www.trendyol.com"
         }
     ]
 }
