@@ -1,50 +1,49 @@
 {
     "firsatlar": [
         {
-            "id": "2rjeyqaxhd6i1hhm9adxg",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
-            "store": "e-bebek",
-            "price": "307 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "👕",
-            "buyUrl": "https://www.ebebek.com"
+            "id": "h74012sjfjlyz5uie9savb",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "Trendyol",
+            "price": "345 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🍼",
+            "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "6r9uomwiny9lirwkqhjy3",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "e-bebek",
-            "price": "113 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "🧻",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "i2y77wzs8rcxib592rypib",
-            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
-            "store": "Joker",
-            "price": "1196 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🌡️",
-            "buyUrl": "https://www.joker.com"
-        },
-        {
-            "id": "qfl0940ioi2whx28ng8l",
+            "id": "nltv7nsosxxslrgymk14",
             "name": "Carter's Organik Pamuk Tulum",
             "store": "Amazon",
-            "price": "501 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
+            "price": "512 TL",
+            "discountBadge": "Süper Fiyat",
             "icon": "👶",
             "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "0vu779yacnvrq5nnuqj8o59",
-            "name": "Sleepy Natural Islak Mendil 12'li",
-            "store": "Trendyol",
-            "price": "219 TL",
+            "id": "l4475ykzrckjpafxidl93p",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
+            "store": "Civil",
+            "price": "224 TL",
             "discountBadge": "En Ucuz Fiyat",
-            "icon": "🧻",
-            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
+            "icon": "👕",
+            "buyUrl": "https://www.civil.com"
+        },
+        {
+            "id": "c2pmbhflead350f8invmbh",
+            "name": "Wee Baby Burun Aspiratörü",
+            "store": "Hepsiburada",
+            "price": "112 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "👃",
+            "buyUrl": "https://www.hepsiburada.com"
+        },
+        {
+            "id": "yi6b47wp0pqa5c6u3bb9te",
+            "name": "Chicco Lite Way Baston Bebek Arabası",
+            "store": "e-bebek",
+            "price": "4855 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🛒",
+            "buyUrl": "https://www.ebebek.com"
         }
     ]
 }
