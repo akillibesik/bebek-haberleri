@@ -1,41 +1,52 @@
 {
     "firsatlar": [
         {
-            "id": "86gaf9upr1p4rtrbf6j2qi",
-            "name": "Wee Baby Burun Aspiratörü",
-            "store": "Civil",
-            "price": "148 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "👃",
-            "buyUrl": "https://www.civil.com"
-        },
-        {
-            "id": "3c5dgvtm4uaosn3vft3kp",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "Civil",
-            "price": "123 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "🧻",
-            "buyUrl": "https://www.civil.com"
-        },
-        {
-            "id": "yut3ebnzrhik7ab41anuzq",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "id": "5tf7x9wt4fyjy99ly0rkhk",
+            "name": "Carter's Organik Pamuk Tulum",
             "store": "Joker",
-            "price": "476 TL",
-            "discountBadge": "Sepette %20",
+            "price": "354 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "👶",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "vks28p1aclmjfdqzbbgxio",
+            "name": "Sleepy Bio Natural Bebek Bezi",
+            "store": "Hepsiburada",
+            "price": "245 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.hepsiburada.com"
+        },
+        {
+            "id": "lhlvjg1ck60tcfmhbiqy5d",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "store": "e-bebek",
+            "price": "879 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🌡️",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "d0v4kr6ubkm443it4ozvs7",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "e-bebek",
+            "price": "490 TL",
+            "discountBadge": "Süper Fiyat",
             "icon": "🍼",
             "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.joker.com"
+            "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "cww4lxqusdl5ulo5nwl7i",
-            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
-            "store": "Joker",
-            "price": "622 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🧸",
-            "buyUrl": "https://www.joker.com"
+            "id": "gutqkz32ol0ha0212gqnti",
+            "name": "Sleepy Natural Islak Mendil 12'li",
+            "store": "e-bebek",
+            "price": "206 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🧻",
+            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
+            "buyUrl": "https://www.ebebek.com"
         }
     ]
 }
