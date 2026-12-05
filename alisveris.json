@@ -1,52 +1,40 @@
 {
     "firsatlar": [
         {
-            "id": "5tf7x9wt4fyjy99ly0rkhk",
-            "name": "Carter's Organik Pamuk Tulum",
-            "store": "Joker",
-            "price": "354 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "👶",
-            "buyUrl": "https://www.joker.com"
-        },
-        {
-            "id": "vks28p1aclmjfdqzbbgxio",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Hepsiburada",
-            "price": "245 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.hepsiburada.com"
-        },
-        {
-            "id": "lhlvjg1ck60tcfmhbiqy5d",
-            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "id": "9gdevecb7yj0xenp0mzeqvm",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
             "store": "e-bebek",
-            "price": "879 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🌡️",
+            "price": "305 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "👕",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "d0v4kr6ubkm443it4ozvs7",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "e-bebek",
-            "price": "490 TL",
+            "id": "1iwd0cjshroswfn41ja4r",
+            "name": "Kraft Berlin Bebek Arabası Grey",
+            "store": "Trendyol",
+            "price": "6431 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🛒",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "lnk6u8wbzsfk3hpstipli",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "Amazon",
+            "price": "392 TL",
             "discountBadge": "Süper Fiyat",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.ebebek.com"
+            "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "gutqkz32ol0ha0212gqnti",
-            "name": "Sleepy Natural Islak Mendil 12'li",
-            "store": "e-bebek",
-            "price": "206 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🧻",
-            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
-            "buyUrl": "https://www.ebebek.com"
+            "id": "epr30csmyhftj707uoz9l",
+            "name": "Wee Baby Burun Aspiratörü",
+            "store": "Hepsiburada",
+            "price": "90 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "👃",
+            "buyUrl": "https://www.hepsiburada.com"
         }
     ]
 }
