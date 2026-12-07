@@ -1,42 +1,41 @@
 {
     "firsatlar": [
         {
-            "id": "o5uaitab9mbbyzi24w1bw",
-            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
-            "store": "Joker",
-            "price": "565 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🧸",
-            "buyUrl": "https://www.joker.com"
+            "id": "o2u0rmhasv77yb9ptnsnh",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "e-bebek",
+            "price": "310 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "🍼",
+            "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "kjqlzc9ddkjw0kdpa70t0k",
-            "name": "Sleepy Natural Islak Mendil 12'li",
+            "id": "ltxzlwpbouape03yvcywn",
+            "name": "Chicco Lite Way Baston Bebek Arabası",
             "store": "Hepsiburada",
-            "price": "167 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🧻",
-            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
+            "price": "4501 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🛒",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "1in6qiizkaxi6224wxw625l",
-            "name": "Lansinoh Manuel Göğüs Pompası",
-            "store": "e-bebek",
-            "price": "621 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "🤱",
-            "buyUrl": "https://www.ebebek.com"
+            "id": "rzfjr7h4t5ie8uecfhge8",
+            "name": "Sleepy Bio Natural Bebek Bezi",
+            "store": "Amazon",
+            "price": "310 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "1fdk0y9qmp908lyzo0cn2z",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "e-bebek",
-            "price": "488 TL",
-            "discountBadge": "Günün Fırsatı",
+            "id": "w7dzit1puziqkgn824fbm",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "Civil",
+            "price": "90 TL",
+            "discountBadge": "Sepette %20",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.ebebek.com"
+            "buyUrl": "https://www.civil.com"
         }
     ]
 }
