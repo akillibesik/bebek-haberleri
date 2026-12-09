@@ -1,50 +1,41 @@
 {
     "firsatlar": [
         {
-            "id": "j5wxpf2ykfcwqs0vsf2ffq",
-            "name": "Pilsan Pratik Mama Sandalyesi",
+            "id": "omlca6q2jdba06nglfcow4",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "store": "Joker",
+            "price": "954 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🌡️",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "v3g8ysy173edzc2955kjis",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "Amazon",
+            "price": "104 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🍼",
+            "buyUrl": "https://www.amazon.com"
+        },
+        {
+            "id": "e8o1uaey6wrz7i1jc41dc",
+            "name": "Sleepy Bio Natural Bebek Bezi",
             "store": "Hepsiburada",
-            "price": "548 TL",
+            "price": "273 TL",
             "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "🪑",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "uofxw1drlfnyw7lksz6mrm",
-            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "id": "u1msqpkw29q0w57ck7nrit",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
             "store": "Amazon",
-            "price": "956 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🌡️",
+            "price": "117 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🧻",
             "buyUrl": "https://www.amazon.com"
-        },
-        {
-            "id": "9c726ducyudw89seguwaa",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
-            "store": "Trendyol",
-            "price": "270 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "👕",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "vl3clhdbgrqqvkoz1j5wd",
-            "name": "Carter's Organik Pamuk Tulum",
-            "store": "Amazon",
-            "price": "595 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "👶",
-            "buyUrl": "https://www.amazon.com"
-        },
-        {
-            "id": "ec4xz5k2senjey8md226d",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Trendyol",
-            "price": "326 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
         }
     ]
 }
