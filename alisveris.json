@@ -1,41 +1,42 @@
 {
     "firsatlar": [
         {
-            "id": "omlca6q2jdba06nglfcow4",
-            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
-            "store": "Joker",
-            "price": "954 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🌡️",
-            "buyUrl": "https://www.joker.com"
-        },
-        {
-            "id": "v3g8ysy173edzc2955kjis",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
-            "store": "Amazon",
-            "price": "104 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🍼",
-            "buyUrl": "https://www.amazon.com"
-        },
-        {
-            "id": "e8o1uaey6wrz7i1jc41dc",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Hepsiburada",
-            "price": "273 TL",
+            "id": "6jxnlnh4h3yj7htk4yeksm",
+            "name": "Sleepy Natural Islak Mendil 12'li",
+            "store": "Civil",
+            "price": "201 TL",
             "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🧻",
+            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
+            "buyUrl": "https://www.civil.com"
+        },
+        {
+            "id": "rogmyuagqmlpy3rkw5nko",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "Hepsiburada",
+            "price": "449 TL",
+            "discountBadge": "En Ucuz Fiyat",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "u1msqpkw29q0w57ck7nrit",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "Amazon",
-            "price": "117 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "🧻",
-            "buyUrl": "https://www.amazon.com"
+            "id": "1gqbfb3ysos4kunwn0s6yx",
+            "name": "Carter's Organik Pamuk Tulum",
+            "store": "Joker",
+            "price": "392 TL",
+            "discountBadge": "Flaş İndirim",
+            "icon": "👶",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "mk47bar6ym849egqd7sm1v",
+            "name": "Chicco Lite Way Baston Bebek Arabası",
+            "store": "Joker",
+            "price": "4589 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🛒",
+            "buyUrl": "https://www.joker.com"
         }
     ]
 }
