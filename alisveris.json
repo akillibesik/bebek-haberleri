@@ -1,39 +1,47 @@
 {
     "firsatlar": [
         {
-            "id": "6jxnlnh4h3yj7htk4yeksm",
-            "name": "Sleepy Natural Islak Mendil 12'li",
-            "store": "Civil",
-            "price": "201 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "🧻",
-            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
-            "buyUrl": "https://www.civil.com"
-        },
-        {
-            "id": "rogmyuagqmlpy3rkw5nko",
+            "id": "7smj7g6y1wnq4fu3tni3u",
             "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "Hepsiburada",
-            "price": "449 TL",
+            "store": "Trendyol",
+            "price": "466 TL",
             "discountBadge": "En Ucuz Fiyat",
             "icon": "🍼",
             "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.hepsiburada.com"
+            "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "1gqbfb3ysos4kunwn0s6yx",
-            "name": "Carter's Organik Pamuk Tulum",
+            "id": "l181mcobbayycx8ohkh1d",
+            "name": "Chicco Lite Way Baston Bebek Arabası",
             "store": "Joker",
-            "price": "392 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "👶",
+            "price": "4406 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🛒",
             "buyUrl": "https://www.joker.com"
         },
         {
-            "id": "mk47bar6ym849egqd7sm1v",
-            "name": "Chicco Lite Way Baston Bebek Arabası",
+            "id": "8fr39caari6e1jto7g931",
+            "name": "Lansinoh Manuel Göğüs Pompası",
+            "store": "Hepsiburada",
+            "price": "534 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🤱",
+            "buyUrl": "https://www.hepsiburada.com"
+        },
+        {
+            "id": "meol6d324ylem3lmvkak3n",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "Trendyol",
+            "price": "331 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "🍼",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "q34pdo8ixwlrnmwnejsic",
+            "name": "Kraft Berlin Bebek Arabası Grey",
             "store": "Joker",
-            "price": "4589 TL",
+            "price": "7171 TL",
             "discountBadge": "Sepette %15",
             "icon": "🛒",
             "buyUrl": "https://www.joker.com"
