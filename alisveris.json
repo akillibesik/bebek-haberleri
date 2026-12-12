@@ -1,50 +1,51 @@
 {
     "firsatlar": [
         {
-            "id": "7smj7g6y1wnq4fu3tni3u",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "Trendyol",
-            "price": "466 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "l181mcobbayycx8ohkh1d",
-            "name": "Chicco Lite Way Baston Bebek Arabası",
-            "store": "Joker",
-            "price": "4406 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🛒",
-            "buyUrl": "https://www.joker.com"
-        },
-        {
-            "id": "8fr39caari6e1jto7g931",
-            "name": "Lansinoh Manuel Göğüs Pompası",
+            "id": "k19wm84fw9yu5j2x5xm7",
+            "name": "Sleepy Bio Natural Bebek Bezi",
             "store": "Hepsiburada",
-            "price": "534 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🤱",
+            "price": "253 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "meol6d324ylem3lmvkak3n",
-            "name": "Philips Avent Antikolik Biberon 260ml",
-            "store": "Trendyol",
-            "price": "331 TL",
-            "discountBadge": "Süper Fiyat",
+            "id": "1ay0f03w05xvmcwt5ts5wr",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "e-bebek",
+            "price": "76 TL",
+            "discountBadge": "%30 İndirim",
             "icon": "🍼",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "9idbuapk5wug7zedy80kgn",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
+            "store": "Trendyol",
+            "price": "224 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "👕",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "q34pdo8ixwlrnmwnejsic",
-            "name": "Kraft Berlin Bebek Arabası Grey",
-            "store": "Joker",
-            "price": "7171 TL",
+            "id": "2k007n2aj8cqqpgni0xs4d",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "e-bebek",
+            "price": "418 TL",
+            "discountBadge": "Flaş İndirim",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "k3z2qchdlmqb0h3g6tf96p",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
+            "store": "Civil",
+            "price": "85 TL",
             "discountBadge": "Sepette %15",
-            "icon": "🛒",
-            "buyUrl": "https://www.joker.com"
+            "icon": "🧻",
+            "buyUrl": "https://www.civil.com"
         }
     ]
 }
