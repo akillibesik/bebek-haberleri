@@ -1,51 +1,41 @@
 {
     "firsatlar": [
         {
-            "id": "k19wm84fw9yu5j2x5xm7",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Hepsiburada",
-            "price": "253 TL",
+            "id": "nimz2aaf2hkd18ffrwb0e7",
+            "name": "Carter's Organik Pamuk Tulum",
+            "store": "Amazon",
+            "price": "455 TL",
             "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "👶",
+            "buyUrl": "https://www.amazon.com"
+        },
+        {
+            "id": "j2zcvyf9hzkwn1s07skhk",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "e-bebek",
+            "price": "85 TL",
+            "discountBadge": "Sepette %20",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "q1artalf9kse4ehir85an",
+            "name": "Lansinoh Manuel Göğüs Pompası",
+            "store": "Hepsiburada",
+            "price": "562 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🤱",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "1ay0f03w05xvmcwt5ts5wr",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
-            "store": "e-bebek",
-            "price": "76 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🍼",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "9idbuapk5wug7zedy80kgn",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
-            "store": "Trendyol",
-            "price": "224 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "👕",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "2k007n2aj8cqqpgni0xs4d",
+            "id": "7xio73a5k1c9gnkxv2se6",
             "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "e-bebek",
-            "price": "418 TL",
+            "store": "Hepsiburada",
+            "price": "466 TL",
             "discountBadge": "Flaş İndirim",
             "icon": "🍼",
             "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "k3z2qchdlmqb0h3g6tf96p",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "Civil",
-            "price": "85 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🧻",
-            "buyUrl": "https://www.civil.com"
+            "buyUrl": "https://www.hepsiburada.com"
         }
     ]
 }
