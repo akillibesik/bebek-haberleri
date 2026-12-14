@@ -1,41 +1,50 @@
 {
     "firsatlar": [
         {
-            "id": "nimz2aaf2hkd18ffrwb0e7",
-            "name": "Carter's Organik Pamuk Tulum",
-            "store": "Amazon",
-            "price": "455 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "👶",
-            "buyUrl": "https://www.amazon.com"
-        },
-        {
-            "id": "j2zcvyf9hzkwn1s07skhk",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "id": "yjqg1mlr4t9n885plsray",
+            "name": "Pilsan Pratik Mama Sandalyesi",
             "store": "e-bebek",
-            "price": "85 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🍼",
+            "price": "439 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🪑",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "q1artalf9kse4ehir85an",
-            "name": "Lansinoh Manuel Göğüs Pompası",
-            "store": "Hepsiburada",
-            "price": "562 TL",
+            "id": "bbu2klmxh8863t0ax0nbmk",
+            "name": "Sleepy Bio Natural Bebek Bezi",
+            "store": "e-bebek",
+            "price": "220 TL",
             "discountBadge": "Sepette %20",
-            "icon": "🤱",
-            "buyUrl": "https://www.hepsiburada.com"
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "7xio73a5k1c9gnkxv2se6",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "Hepsiburada",
-            "price": "466 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.hepsiburada.com"
+            "id": "16v0zzv9v83ci4docsi139",
+            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
+            "store": "Trendyol",
+            "price": "618 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🧸",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "j5ncnlgrjuib6z6snicxf5",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
+            "store": "Amazon",
+            "price": "104 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🧻",
+            "buyUrl": "https://www.amazon.com"
+        },
+        {
+            "id": "kpcfn6wuqwail0f5y3jyvr",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "store": "e-bebek",
+            "price": "1060 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🌡️",
+            "buyUrl": "https://www.ebebek.com"
         }
     ]
 }
