@@ -1,49 +1,51 @@
 {
     "firsatlar": [
         {
-            "id": "fafqewh34ech2xx5okuxl5",
-            "name": "Pilsan Pratik Mama Sandalyesi",
-            "store": "Joker",
-            "price": "352 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🪑",
-            "buyUrl": "https://www.joker.com"
-        },
-        {
-            "id": "omwnn9g7vki12lf7fv7hmwd",
-            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
-            "store": "Amazon",
-            "price": "709 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "🧸",
-            "buyUrl": "https://www.amazon.com"
-        },
-        {
-            "id": "gfp1ci77r66sk9aybmjcm",
-            "name": "Kraft Berlin Bebek Arabası Grey",
-            "store": "Hepsiburada",
-            "price": "6471 TL",
+            "id": "d7vn86riueqexck885pwh",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
+            "store": "Civil",
+            "price": "105 TL",
             "discountBadge": "Sepette %15",
-            "icon": "🛒",
-            "buyUrl": "https://www.hepsiburada.com"
+            "icon": "🧻",
+            "buyUrl": "https://www.civil.com"
         },
         {
-            "id": "99u15r33abh786uu85gwu8",
-            "name": "Carter's Organik Pamuk Tulum",
+            "id": "lunr4jc3d6ebfide43nc4",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
             "store": "Joker",
-            "price": "428 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "👶",
+            "price": "864 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🌡️",
             "buyUrl": "https://www.joker.com"
         },
         {
-            "id": "9zx6kh2kp07qt4zrwt64am",
-            "name": "Lansinoh Manuel Göğüs Pompası",
-            "store": "e-bebek",
-            "price": "475 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "🤱",
-            "buyUrl": "https://www.ebebek.com"
+            "id": "v9v4niprhk8a1nwaby5jq",
+            "name": "Sleepy Bio Natural Bebek Bezi",
+            "store": "Trendyol",
+            "price": "305 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "v9o79f8clul3fwuxv501tk",
+            "name": "Pilsan Pratik Mama Sandalyesi",
+            "store": "Civil",
+            "price": "379 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🪑",
+            "buyUrl": "https://www.civil.com"
+        },
+        {
+            "id": "ipaeketznzjie18y2gx6xa",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "Joker",
+            "price": "460 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "buyUrl": "https://www.joker.com"
         }
     ]
 }
