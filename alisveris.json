@@ -1,49 +1,48 @@
 {
     "firsatlar": [
         {
-            "id": "yjqg1mlr4t9n885plsray",
+            "id": "fafqewh34ech2xx5okuxl5",
             "name": "Pilsan Pratik Mama Sandalyesi",
-            "store": "e-bebek",
-            "price": "439 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🪑",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "bbu2klmxh8863t0ax0nbmk",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "e-bebek",
-            "price": "220 TL",
+            "store": "Joker",
+            "price": "352 TL",
             "discountBadge": "Sepette %20",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.ebebek.com"
+            "icon": "🪑",
+            "buyUrl": "https://www.joker.com"
         },
         {
-            "id": "16v0zzv9v83ci4docsi139",
+            "id": "omwnn9g7vki12lf7fv7hmwd",
             "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
-            "store": "Trendyol",
-            "price": "618 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🧸",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "j5ncnlgrjuib6z6snicxf5",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
             "store": "Amazon",
-            "price": "104 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "🧻",
+            "price": "709 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🧸",
             "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "kpcfn6wuqwail0f5y3jyvr",
-            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "id": "gfp1ci77r66sk9aybmjcm",
+            "name": "Kraft Berlin Bebek Arabası Grey",
+            "store": "Hepsiburada",
+            "price": "6471 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🛒",
+            "buyUrl": "https://www.hepsiburada.com"
+        },
+        {
+            "id": "99u15r33abh786uu85gwu8",
+            "name": "Carter's Organik Pamuk Tulum",
+            "store": "Joker",
+            "price": "428 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "👶",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "9zx6kh2kp07qt4zrwt64am",
+            "name": "Lansinoh Manuel Göğüs Pompası",
             "store": "e-bebek",
-            "price": "1060 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🌡️",
+            "price": "475 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🤱",
             "buyUrl": "https://www.ebebek.com"
         }
     ]
