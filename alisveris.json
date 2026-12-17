@@ -1,51 +1,40 @@
 {
     "firsatlar": [
         {
-            "id": "d7vn86riueqexck885pwh",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "Civil",
-            "price": "105 TL",
+            "id": "wpvg8h6rtisrifnfpy5ir",
+            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
+            "store": "Joker",
+            "price": "580 TL",
             "discountBadge": "Sepette %15",
-            "icon": "🧻",
+            "icon": "🧸",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "4vi7isvwn5eqpia5zigxtc",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "e-bebek",
+            "price": "103 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🍼",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "6i3bi6nf3ehuix48lenco",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
+            "store": "Civil",
+            "price": "309 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "👕",
             "buyUrl": "https://www.civil.com"
         },
         {
-            "id": "lunr4jc3d6ebfide43nc4",
+            "id": "yx0p4c9xmff5ygkd0j36ax",
             "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
-            "store": "Joker",
-            "price": "864 TL",
+            "store": "e-bebek",
+            "price": "955 TL",
             "discountBadge": "En Ucuz Fiyat",
             "icon": "🌡️",
-            "buyUrl": "https://www.joker.com"
-        },
-        {
-            "id": "v9v4niprhk8a1nwaby5jq",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Trendyol",
-            "price": "305 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "v9o79f8clul3fwuxv501tk",
-            "name": "Pilsan Pratik Mama Sandalyesi",
-            "store": "Civil",
-            "price": "379 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🪑",
-            "buyUrl": "https://www.civil.com"
-        },
-        {
-            "id": "ipaeketznzjie18y2gx6xa",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "Joker",
-            "price": "460 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.joker.com"
+            "buyUrl": "https://www.ebebek.com"
         }
     ]
 }
