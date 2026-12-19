@@ -1,42 +1,51 @@
 {
     "firsatlar": [
         {
-            "id": "7wvsj8p4hsqhvd362khkge",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
-            "store": "Trendyol",
-            "price": "226 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "👕",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "b6rg031nmgpesckg1t272b",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "id": "ba01atai4xtt9nmogmnna",
+            "name": "Sleepy Bio Natural Bebek Bezi",
             "store": "Hepsiburada",
-            "price": "432 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
+            "price": "271 TL",
+            "discountBadge": "Günün Fırsatı",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "oolpn6u3owmtu3fhgw11ah",
-            "name": "Carter's Organik Pamuk Tulum",
+            "id": "xcgl93z9frtp1nlo5gje",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
+            "store": "Joker",
+            "price": "1118 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🌡️",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "2ghmeifzzmoabhcq0sa47k",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "Amazon",
+            "price": "94 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🍼",
+            "buyUrl": "https://www.amazon.com"
+        },
+        {
+            "id": "en7tkbbkeer64dy2vqyyaw",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
             "store": "Trendyol",
-            "price": "434 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "👶",
+            "price": "394 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "mynwv7punsfh8j0sglc6",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Trendyol",
-            "price": "294 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
+            "id": "ydqfukp3am9rtoc75oc8u8",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
+            "store": "Civil",
+            "price": "290 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "👕",
+            "buyUrl": "https://www.civil.com"
         }
     ]
 }
