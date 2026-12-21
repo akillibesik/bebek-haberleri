@@ -1,50 +1,51 @@
 {
     "firsatlar": [
         {
-            "id": "17tdl0z6ld5y24kr0zuqj",
-            "name": "Lansinoh Manuel Göğüs Pompası",
+            "id": "23w7gtdiwy9a8mg164i3su",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
             "store": "Trendyol",
-            "price": "496 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🤱",
+            "price": "307 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "👕",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "nwzwrkz1lisxouqzcmkl",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "id": "34s2jn9foe54hkpfpw870u",
+            "name": "Kraft Berlin Bebek Arabası Grey",
+            "store": "Joker",
+            "price": "5791 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🛒",
+            "buyUrl": "https://www.joker.com"
+        },
+        {
+            "id": "a9as1aa32ikp0fwe88eh67",
+            "name": "Sleepy Natural Islak Mendil 12'li",
             "store": "e-bebek",
-            "price": "498 TL",
+            "price": "165 TL",
             "discountBadge": "Günün Fırsatı",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "icon": "🧻",
+            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "l9yw81l69zy3uz1tsxvzp",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "Civil",
-            "price": "100 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🧻",
-            "buyUrl": "https://www.civil.com"
+            "id": "qlozgjn9i7oe3ay2f5op1h",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "Hepsiburada",
+            "price": "400 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "e8nycjyjqmn1n46vy24aur",
-            "name": "Wee Baby Burun Aspiratörü",
-            "store": "Civil",
-            "price": "131 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "👃",
-            "buyUrl": "https://www.civil.com"
-        },
-        {
-            "id": "upa01n37rvbzvvezstmyo",
-            "name": "Carter's Organik Pamuk Tulum",
-            "store": "Trendyol",
-            "price": "594 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "👶",
-            "buyUrl": "https://www.trendyol.com"
+            "id": "ts3znl29v4hvv9ac6fwvi",
+            "name": "Lansinoh Manuel Göğüs Pompası",
+            "store": "e-bebek",
+            "price": "679 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🤱",
+            "buyUrl": "https://www.ebebek.com"
         }
     ]
 }
