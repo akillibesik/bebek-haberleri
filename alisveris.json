@@ -1,49 +1,40 @@
 {
     "firsatlar": [
         {
-            "id": "64jgk3nqgi7exhfn96w27",
-            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
-            "store": "Trendyol",
-            "price": "1131 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "🌡️",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "yf2sdf4llcqczyxfwzu3xd",
-            "name": "Wee Baby Burun Aspiratörü",
+            "id": "l6veyx0rop88n5z4eht24",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
             "store": "e-bebek",
-            "price": "106 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "👃",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "fogical36ki1pa6sevsbnjh",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
-            "store": "e-bebek",
-            "price": "219 TL",
+            "price": "113 TL",
             "discountBadge": "Sepette %20",
-            "icon": "👕",
+            "icon": "🧻",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "pu42t0ifmf8devj2aj6p3h",
+            "id": "r15bvwcbctstz2w8hs4z8",
+            "name": "Chicco Lite Way Baston Bebek Arabası",
+            "store": "Hepsiburada",
+            "price": "4611 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🛒",
+            "buyUrl": "https://www.hepsiburada.com"
+        },
+        {
+            "id": "ikb4zpfwul9op47xwj0zd",
+            "name": "Lansinoh Manuel Göğüs Pompası",
+            "store": "e-bebek",
+            "price": "530 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🤱",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "bcmqf0qzyd8bu49n90d7n",
             "name": "Sleepy Natural Islak Mendil 12'li",
-            "store": "Civil",
-            "price": "166 TL",
-            "discountBadge": "%30 İndirim",
+            "store": "Trendyol",
+            "price": "160 TL",
+            "discountBadge": "Flaş İndirim",
             "icon": "🧻",
             "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
-            "buyUrl": "https://www.civil.com"
-        },
-        {
-            "id": "oqkyhatpigcf3ktky6qylw",
-            "name": "Carter's Organik Pamuk Tulum",
-            "store": "Trendyol",
-            "price": "532 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "👶",
             "buyUrl": "https://www.trendyol.com"
         }
     ]
