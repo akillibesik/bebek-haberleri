@@ -1,41 +1,51 @@
 {
     "firsatlar": [
         {
-            "id": "l6veyx0rop88n5z4eht24",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
+            "id": "dha80beq1fh2zx10at4ioi",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "Trendyol",
+            "price": "295 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🍼",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "c0bzzlepvas351szeloxor",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
             "store": "e-bebek",
-            "price": "113 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🧻",
+            "price": "93 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "🍼",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "r15bvwcbctstz2w8hs4z8",
-            "name": "Chicco Lite Way Baston Bebek Arabası",
+            "id": "13wxol2yvk0kn8tlflkgj1a",
+            "name": "Sleepy Bio Natural Bebek Bezi",
+            "store": "Trendyol",
+            "price": "248 TL",
+            "discountBadge": "Flaş İndirim",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "34jgpzsdp463n4f7zbge1r",
+            "name": "Kraft Berlin Bebek Arabası Grey",
             "store": "Hepsiburada",
-            "price": "4611 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
+            "price": "7311 TL",
+            "discountBadge": "%30 İndirim",
             "icon": "🛒",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "ikb4zpfwul9op47xwj0zd",
-            "name": "Lansinoh Manuel Göğüs Pompası",
-            "store": "e-bebek",
-            "price": "530 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "🤱",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "bcmqf0qzyd8bu49n90d7n",
-            "name": "Sleepy Natural Islak Mendil 12'li",
-            "store": "Trendyol",
-            "price": "160 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🧻",
-            "imageUrl": "https://cdn.dsmcdn.com/ty940/product/media/images/20230610/18/370192839_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
+            "id": "fu49q9zt256u94md0p8ss",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "Hepsiburada",
+            "price": "516 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "buyUrl": "https://www.hepsiburada.com"
         }
     ]
 }
