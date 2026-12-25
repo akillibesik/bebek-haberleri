@@ -1,51 +1,42 @@
 {
     "firsatlar": [
         {
-            "id": "dha80beq1fh2zx10at4ioi",
-            "name": "Philips Avent Antikolik Biberon 260ml",
-            "store": "Trendyol",
-            "price": "295 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "🍼",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "c0bzzlepvas351szeloxor",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
-            "store": "e-bebek",
-            "price": "93 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "🍼",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "13wxol2yvk0kn8tlflkgj1a",
+            "id": "kd7lkjtdmo0gpywyv9cx1g",
             "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Trendyol",
-            "price": "248 TL",
-            "discountBadge": "Flaş İndirim",
+            "store": "Hepsiburada",
+            "price": "259 TL",
+            "discountBadge": "%30 İndirim",
             "icon": "🍼",
             "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "34jgpzsdp463n4f7zbge1r",
-            "name": "Kraft Berlin Bebek Arabası Grey",
-            "store": "Hepsiburada",
-            "price": "7311 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🛒",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "fu49q9zt256u94md0p8ss",
+            "id": "kl9i2edpxm9nyqw5f8oxp",
             "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
             "store": "Hepsiburada",
-            "price": "516 TL",
-            "discountBadge": "Sepette %20",
+            "price": "502 TL",
+            "discountBadge": "Flaş İndirim",
             "icon": "🍼",
             "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
             "buyUrl": "https://www.hepsiburada.com"
+        },
+        {
+            "id": "19dl03zea1wzm0yo31d5n",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "Trendyol",
+            "price": "399 TL",
+            "discountBadge": "Flaş İndirim",
+            "icon": "🍼",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "chh8xom2xvtvt8dzh68jko",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "Civil",
+            "price": "97 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🍼",
+            "buyUrl": "https://www.civil.com"
         }
     ]
 }
