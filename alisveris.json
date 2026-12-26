@@ -1,42 +1,40 @@
 {
     "firsatlar": [
         {
-            "id": "kd7lkjtdmo0gpywyv9cx1g",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Hepsiburada",
-            "price": "259 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.hepsiburada.com"
+            "id": "d92ld2woi1dvsu94ugalp",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
+            "store": "Amazon",
+            "price": "88 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🧻",
+            "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "kl9i2edpxm9nyqw5f8oxp",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "Hepsiburada",
-            "price": "502 TL",
-            "discountBadge": "Flaş İndirim",
+            "id": "691c7tvs8q8xz1k2mf9c0j",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "Amazon",
+            "price": "79 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.hepsiburada.com"
+            "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "19dl03zea1wzm0yo31d5n",
-            "name": "Philips Avent Antikolik Biberon 260ml",
+            "id": "wnh5m5asbnietfmmz0c3",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
             "store": "Trendyol",
-            "price": "399 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🍼",
+            "price": "273 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "👕",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "chh8xom2xvtvt8dzh68jko",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
-            "store": "Civil",
-            "price": "97 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🍼",
-            "buyUrl": "https://www.civil.com"
+            "id": "x93vjwfsi3a88vwkhuhw6p",
+            "name": "Lansinoh Manuel Göğüs Pompası",
+            "store": "Hepsiburada",
+            "price": "608 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🤱",
+            "buyUrl": "https://www.hepsiburada.com"
         }
     ]
 }
