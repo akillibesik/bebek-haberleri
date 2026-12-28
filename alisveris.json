@@ -1,41 +1,50 @@
 {
     "firsatlar": [
         {
-            "id": "tn04qxq4eo2g8pmakg8nw",
-            "name": "Pilsan Pratik Mama Sandalyesi",
+            "id": "rl088bruzsrre6vsac0ms",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "Trendyol",
+            "price": "328 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🍼",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "14xov4iswkwj9bcbczuwpou",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
+            "store": "e-bebek",
+            "price": "109 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🧻",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "4sv19pynaginup13yvceh",
+            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
+            "store": "Trendyol",
+            "price": "742 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🧸",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "zlivdbsbfgdhxj9mmikvtc",
+            "name": "Sleepy Bio Natural Bebek Bezi",
             "store": "Hepsiburada",
-            "price": "424 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "🪑",
+            "price": "342 TL",
+            "discountBadge": "En Ucuz Fiyat",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
             "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "poddz99savpf5c2v832t5",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "id": "7kurz5gj1stobxdpvpaljb",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
             "store": "e-bebek",
-            "price": "418 TL",
-            "discountBadge": "Sepette %20",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "price": "191 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "👕",
             "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "q4dv2hy5lqn3rgw9a8pp",
-            "name": "Lansinoh Manuel Göğüs Pompası",
-            "store": "e-bebek",
-            "price": "510 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "🤱",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "cqglitj7t0iou33dq6dce",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "Joker",
-            "price": "86 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🧻",
-            "buyUrl": "https://www.joker.com"
         }
     ]
 }
