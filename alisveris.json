@@ -1,49 +1,48 @@
 {
     "firsatlar": [
         {
-            "id": "rl088bruzsrre6vsac0ms",
-            "name": "Philips Avent Antikolik Biberon 260ml",
+            "id": "dr6w1oexog7g2bqxo5e47",
+            "name": "Kraft Berlin Bebek Arabası Grey",
             "store": "Trendyol",
-            "price": "328 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🍼",
+            "price": "7152 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🛒",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "14xov4iswkwj9bcbczuwpou",
+            "id": "vtgnolu1b1x8254xsgn4",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "e-bebek",
+            "price": "83 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🍼",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "smky0jq31utm109u60x4",
             "name": "Uni Baby Aktif Islak Mendil 3'lü",
             "store": "e-bebek",
-            "price": "109 TL",
-            "discountBadge": "En Ucuz Fiyat",
+            "price": "87 TL",
+            "discountBadge": "Sepette %15",
             "icon": "🧻",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "4sv19pynaginup13yvceh",
-            "name": "Fisher-Price Eğitici Köpekçik (Yumuşak)",
+            "id": "a2v625uezl8hc7ho6px7fv",
+            "name": "Lansinoh Manuel Göğüs Pompası",
             "store": "Trendyol",
-            "price": "742 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🧸",
+            "price": "560 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "🤱",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "zlivdbsbfgdhxj9mmikvtc",
-            "name": "Sleepy Bio Natural Bebek Bezi",
-            "store": "Hepsiburada",
-            "price": "342 TL",
-            "discountBadge": "En Ucuz Fiyat",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.hepsiburada.com"
-        },
-        {
-            "id": "7kurz5gj1stobxdpvpaljb",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
+            "id": "qgcmw6o5umub1b1t7ts7c",
+            "name": "Chicco Lite Way Baston Bebek Arabası",
             "store": "e-bebek",
-            "price": "191 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "👕",
+            "price": "4582 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🛒",
             "buyUrl": "https://www.ebebek.com"
         }
     ]
