@@ -1,49 +1,51 @@
 {
     "firsatlar": [
         {
-            "id": "dr6w1oexog7g2bqxo5e47",
-            "name": "Kraft Berlin Bebek Arabası Grey",
+            "id": "5tqvh931a7rqo5g0h8kxca",
+            "name": "Sleepy Bio Natural Bebek Bezi",
             "store": "Trendyol",
-            "price": "7152 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🛒",
+            "price": "281 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "vtgnolu1b1x8254xsgn4",
+            "id": "ybl3a7rf7mfxfrnuo5ows",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "e-bebek",
+            "price": "511 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "0q8ltrfcgggf7t5pe8xzm7f",
+            "name": "Pilsan Pratik Mama Sandalyesi",
+            "store": "e-bebek",
+            "price": "447 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🪑",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "ss3cba4jb2ei984lmtab9n",
             "name": "Bebedor Silikon Damaklı Emzik 2'li",
             "store": "e-bebek",
-            "price": "83 TL",
-            "discountBadge": "Günün Fırsatı",
+            "price": "77 TL",
+            "discountBadge": "%30 İndirim",
             "icon": "🍼",
             "buyUrl": "https://www.ebebek.com"
         },
         {
-            "id": "smky0jq31utm109u60x4",
-            "name": "Uni Baby Aktif Islak Mendil 3'lü",
-            "store": "e-bebek",
-            "price": "87 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🧻",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "a2v625uezl8hc7ho6px7fv",
-            "name": "Lansinoh Manuel Göğüs Pompası",
+            "id": "ck0zi69qy4b6l9zoa10e6p",
+            "name": "Kraft Berlin Bebek Arabası Grey",
             "store": "Trendyol",
-            "price": "560 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "🤱",
-            "buyUrl": "https://www.trendyol.com"
-        },
-        {
-            "id": "qgcmw6o5umub1b1t7ts7c",
-            "name": "Chicco Lite Way Baston Bebek Arabası",
-            "store": "e-bebek",
-            "price": "4582 TL",
+            "price": "7207 TL",
             "discountBadge": "Sepette %15",
             "icon": "🛒",
-            "buyUrl": "https://www.ebebek.com"
+            "buyUrl": "https://www.trendyol.com"
         }
     ]
 }
