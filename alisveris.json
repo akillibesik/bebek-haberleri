@@ -1,51 +1,40 @@
 {
     "firsatlar": [
         {
-            "id": "5tqvh931a7rqo5g0h8kxca",
-            "name": "Sleepy Bio Natural Bebek Bezi",
+            "id": "080cav2kj8vnl0p0wo6rlbn",
+            "name": "Carter's Organik Pamuk Tulum",
             "store": "Trendyol",
-            "price": "281 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "price": "461 TL",
+            "discountBadge": "Flaş İndirim",
+            "icon": "👶",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "ybl3a7rf7mfxfrnuo5ows",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "e-bebek",
-            "price": "511 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "0q8ltrfcgggf7t5pe8xzm7f",
+            "id": "ru98xedtgka9ajed46c4t",
             "name": "Pilsan Pratik Mama Sandalyesi",
-            "store": "e-bebek",
-            "price": "447 TL",
-            "discountBadge": "Sepette %15",
+            "store": "Hepsiburada",
+            "price": "361 TL",
+            "discountBadge": "Kaçırılmayacak Fiyat",
             "icon": "🪑",
-            "buyUrl": "https://www.ebebek.com"
+            "buyUrl": "https://www.hepsiburada.com"
         },
         {
-            "id": "ss3cba4jb2ei984lmtab9n",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
-            "store": "e-bebek",
-            "price": "77 TL",
-            "discountBadge": "%30 İndirim",
-            "icon": "🍼",
-            "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "ck0zi69qy4b6l9zoa10e6p",
-            "name": "Kraft Berlin Bebek Arabası Grey",
+            "id": "47y9gteyh9jszd5vau2em8",
+            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
             "store": "Trendyol",
-            "price": "7207 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🛒",
+            "price": "290 TL",
+            "discountBadge": "Günün Fırsatı",
+            "icon": "👕",
             "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "t7k5o451wra79frpu6hq",
+            "name": "Lansinoh Manuel Göğüs Pompası",
+            "store": "Hepsiburada",
+            "price": "500 TL",
+            "discountBadge": "Sepette %15",
+            "icon": "🤱",
+            "buyUrl": "https://www.hepsiburada.com"
         }
     ]
 }
