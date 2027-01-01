@@ -1,40 +1,42 @@
 {
     "firsatlar": [
         {
-            "id": "080cav2kj8vnl0p0wo6rlbn",
-            "name": "Carter's Organik Pamuk Tulum",
+            "id": "rxwhs5juhhjz24cj4ne83",
+            "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
             "store": "Trendyol",
-            "price": "461 TL",
-            "discountBadge": "Flaş İndirim",
-            "icon": "👶",
+            "price": "1187 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🌡️",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "ru98xedtgka9ajed46c4t",
-            "name": "Pilsan Pratik Mama Sandalyesi",
-            "store": "Hepsiburada",
-            "price": "361 TL",
-            "discountBadge": "Kaçırılmayacak Fiyat",
-            "icon": "🪑",
-            "buyUrl": "https://www.hepsiburada.com"
-        },
-        {
-            "id": "47y9gteyh9jszd5vau2em8",
-            "name": "Yenidoğan 5'li Pamuklu Zıbın Seti",
-            "store": "Trendyol",
+            "id": "5mj5ts0cwz7ny9pk550ha",
+            "name": "Sleepy Bio Natural Bebek Bezi",
+            "store": "Amazon",
             "price": "290 TL",
-            "discountBadge": "Günün Fırsatı",
-            "icon": "👕",
-            "buyUrl": "https://www.trendyol.com"
+            "discountBadge": "Kaçırılmayacak Fiyat",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
+            "buyUrl": "https://www.amazon.com"
         },
         {
-            "id": "t7k5o451wra79frpu6hq",
-            "name": "Lansinoh Manuel Göğüs Pompası",
-            "store": "Hepsiburada",
-            "price": "500 TL",
+            "id": "bkmg5dca058mpivz0z19i",
+            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
+            "store": "e-bebek",
+            "price": "445 TL",
+            "discountBadge": "Süper Fiyat",
+            "icon": "🍼",
+            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
+            "buyUrl": "https://www.ebebek.com"
+        },
+        {
+            "id": "abd64bd7ec59puzli4rm",
+            "name": "Bebedor Silikon Damaklı Emzik 2'li",
+            "store": "Amazon",
+            "price": "72 TL",
             "discountBadge": "Sepette %15",
-            "icon": "🤱",
-            "buyUrl": "https://www.hepsiburada.com"
+            "icon": "🍼",
+            "buyUrl": "https://www.amazon.com"
         }
     ]
 }
