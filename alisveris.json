@@ -1,42 +1,40 @@
 {
     "firsatlar": [
         {
-            "id": "rxwhs5juhhjz24cj4ne83",
+            "id": "1ep3f7nezh71r0doa8duys",
+            "name": "Kraft Berlin Bebek Arabası Grey",
+            "store": "Trendyol",
+            "price": "6107 TL",
+            "discountBadge": "%30 İndirim",
+            "icon": "🛒",
+            "buyUrl": "https://www.trendyol.com"
+        },
+        {
+            "id": "hpfxrnrk7jcz9tizxpeat",
             "name": "Chicco Temassız Kızılötesi Ateş Ölçer",
             "store": "Trendyol",
-            "price": "1187 TL",
-            "discountBadge": "Sepette %20",
+            "price": "1327 TL",
+            "discountBadge": "En Ucuz Fiyat",
             "icon": "🌡️",
             "buyUrl": "https://www.trendyol.com"
         },
         {
-            "id": "5mj5ts0cwz7ny9pk550ha",
-            "name": "Sleepy Bio Natural Bebek Bezi",
+            "id": "41jjq69l6t3y5rb32jhg3f",
+            "name": "Uni Baby Aktif Islak Mendil 3'lü",
             "store": "Amazon",
-            "price": "290 TL",
+            "price": "111 TL",
+            "discountBadge": "Sepette %20",
+            "icon": "🧻",
+            "buyUrl": "https://www.amazon.com"
+        },
+        {
+            "id": "p2d92bzz9acm7w9qgkbzd",
+            "name": "Philips Avent Antikolik Biberon 260ml",
+            "store": "e-bebek",
+            "price": "387 TL",
             "discountBadge": "Kaçırılmayacak Fiyat",
             "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty953/product/media/images/20230620/15/384729104/850192834_1_org_zoom.jpg",
-            "buyUrl": "https://www.amazon.com"
-        },
-        {
-            "id": "bkmg5dca058mpivz0z19i",
-            "name": "Prima Aktif Bebek Bezi Fırsat Paketi",
-            "store": "e-bebek",
-            "price": "445 TL",
-            "discountBadge": "Süper Fiyat",
-            "icon": "🍼",
-            "imageUrl": "https://cdn.dsmcdn.com/ty900/product/media/images/20230520/12/350192039_1_org_zoom.jpg",
             "buyUrl": "https://www.ebebek.com"
-        },
-        {
-            "id": "abd64bd7ec59puzli4rm",
-            "name": "Bebedor Silikon Damaklı Emzik 2'li",
-            "store": "Amazon",
-            "price": "72 TL",
-            "discountBadge": "Sepette %15",
-            "icon": "🍼",
-            "buyUrl": "https://www.amazon.com"
         }
     ]
 }
